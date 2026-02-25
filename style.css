@@ -11,7 +11,120 @@ html,
 body {
   height: 100%;
   width: 100%;
-  background-image: url('./assets/grad.png');
+  background-image: url("./assets/grad.png");
   background-position: center;
   background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.mainContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mainContainer h1 {
+  font-size: 48px;
+}
+
+.calculator-ui {
+  padding: 25px;
+  width: 360px;
+  background: rgba(36, 45, 59, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.calculator-ui #previous-display{
+  width: fit-content;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 4px 15px;
+  font-size: 20px;
+  margin-bottom: 20px;
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.5),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.05);
+} 
+
+.calculator-ui .display {
+  width: 100%;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  border: none;
+  color: white;
+  text-align: right;
+  padding: 0 15px;
+  font-size: 40px;
+  margin-bottom: 20px;
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, 0.5),
+    inset -2px -2px 5px rgba(255, 255, 255, 0.05);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.buttons button {
+  width: 100%;
+  height: 60px;
+  background: #242d3b;
+  border-radius: 12px;
+  cursor: pointer;
+  border: none;
+  font-size: 18px;
+  box-shadow:
+    -4px -4px 10px rgba(255, 255, 255, 0.05),
+    4px 4px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.buttons button:hover {
+  background: #171c25;
+  transform: translateY(-4px);
+}
+
+.buttons button:active {
+  box-shadow:
+    inset 4px 4px 8px rgba(0, 0, 0, 0.5),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.02);
+  transform: translateY(1px);
+}
+
+.number {
+  color: #fff;
+}
+
+.operator {
+  color: #00dfff;
+}
+
+.buttons #reset{
+  grid-column: span 2;
+}
+
+.buttons #equal {
+  width: 100%;
+  grid-column: span 2;
+  background: #ff0077;
+  box-shadow: 0 4px 15px rgba(201, 61, 119, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+.buttons #equal:hover {
+  background: #dd056a;
 }
