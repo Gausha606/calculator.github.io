@@ -1,6 +1,6 @@
 # 🧮 Modern Neumorphic Calculator
 
-**[🌐 Check Website](https://www.google.com/search?q=https://gausha606.github.io/calculator.github.io/)**
+**[🌐 Check Website](https://gausha606.github.io/calculator.github.io/)**
 
 ## Ek high-precision mathematical engine jo "Dual-State Display" aur "State Machine Logic" ka use karta hai. Isme error-handling aur floating-point precision ko prioritize kiya gaya hai.
 
